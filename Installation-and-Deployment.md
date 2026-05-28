@@ -12,14 +12,14 @@ You run the whole stack on your own infrastructure. The backing stores — Postg
 
 The operator documentation is the authoritative procedure for a self-hosted bring-up:
 
-- [Deployment](../operators/ops/deployment.md) — bring-up and topologies.
-- [Single-node on EC2](../operators/ops/ec2-single-node.md) — a complete single-node deployment.
-- [Backup and disaster recovery](../operators/ops/backup-dr.md).
-- [PKI and certificates](../operators/ops/pki-and-certs.md).
+- [Deployment](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/operators/ops/deployment.md) — bring-up and topologies.
+- [Single-node on EC2](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/operators/ops/ec2-single-node.md) — a complete single-node deployment.
+- [Backup and disaster recovery](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/operators/ops/backup-dr.md).
+- [PKI and certificates](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/operators/ops/pki-and-certs.md).
 
 ## Air-gapped
 
-For isolated or offline networks with no outbound internet, the same self-hosted stack runs with no external dependencies. Updates, provider credentials, and rule packs are brought in out of band rather than fetched over the network. The [air-gapped deployment runbook](../operators/ops/runbooks/air-gapped-deployment.md) is the authoritative procedure for this model.
+For isolated or offline networks with no outbound internet, the same self-hosted stack runs with no external dependencies. Updates, provider credentials, and rule packs are brought in out of band rather than fetched over the network. The [air-gapped deployment runbook](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/operators/ops/runbooks/air-gapped-deployment.md) is the authoritative procedure for this model.
 
 ## Choosing a model
 

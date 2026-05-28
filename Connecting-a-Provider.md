@@ -1,6 +1,6 @@
 # Connecting a Provider
 
-Getting an upstream provider serving traffic through the gateway is a short setup chain in the Control Plane: register a **provider**, attach a **credential**, write a **routing rule**, and issue a **virtual key** for callers. The full reference is the [routing and connectivity guide](../users/features/cp-ui/ai-gateway-routing.md).
+Getting an upstream provider serving traffic through the gateway is a short setup chain in the Control Plane: register a **provider**, attach a **credential**, write a **routing rule**, and issue a **virtual key** for callers. The full reference is the [routing and connectivity guide](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/users/features/cp-ui/ai-gateway-routing.md).
 
 ## 1. Register the provider
 
@@ -22,6 +22,6 @@ With those four in place, point your SDK at the gateway with the virtual key and
 
 ## See also
 
-- [Routing and connectivity guide](../users/features/cp-ui/ai-gateway-routing.md) — the complete reference for these pages.
+- [Routing and connectivity guide](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/users/features/cp-ui/ai-gateway-routing.md) — the complete reference for these pages.
 - [API and Client Integration](API-and-Client-Integration) — calling the gateway once a provider is connected.
 - [Core Concepts](Core-Concepts) — providers, credentials, routing rules, and virtual keys.

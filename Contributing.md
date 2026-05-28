@@ -1,14 +1,14 @@
 # Contributing
 
-Contributions are welcome. The canonical guide is [`CONTRIBUTING.md`](../../CONTRIBUTING.md) in the repository root; this page summarizes it.
+Contributions are welcome. The canonical guide is [`CONTRIBUTING.md`](https://github.com/AlphaBitCore/nexus-gateway/blob/main/CONTRIBUTING.md) in the repository root; this page summarizes it.
 
 ## Read these first
 
 Three documents orient you before you write code:
 
-- [`CLAUDE.md`](../../CLAUDE.md) — the binding rules (plan and todo discipline, English-only artifacts, IAM impact review, and more).
-- [Documentation index](../README.md) — onboarding and the developer doc map.
-- [Architecture documentation index](../developers/architecture/README.md) — what to read before editing a given area.
+- [`CLAUDE.md`](https://github.com/AlphaBitCore/nexus-gateway/blob/main/CLAUDE.md) — the binding rules (plan and todo discipline, English-only artifacts, IAM impact review, and more).
+- [Documentation index](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/README.md) — onboarding and the developer doc map.
+- [Architecture documentation index](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/developers/architecture/README.md) — what to read before editing a given area.
 
 ## How to make a change
 
@@ -21,7 +21,7 @@ Three documents orient you before you write code:
 7. **Verify** — green tests plus the completion checklist in `CLAUDE.md`.
 8. **Ask before committing** — never auto-commit; wait for explicit instruction.
 
-Style and conventions are documented in [`conventions.md`](../developers/workflow/conventions.md), the soft-guidance companion to the binding rules.
+Style and conventions are documented in [`conventions.md`](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/developers/workflow/conventions.md), the soft-guidance companion to the binding rules.
 
 ## Pre-commit checks
 

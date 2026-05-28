@@ -1,6 +1,6 @@
 # API and Client Integration
 
-The AI Gateway exposes an HTTP API that mirrors the provider SDK shapes you already use. You keep your SDK and change only the base URL and the credential. The full caller's reference is the [ingress API guide](../developers/architecture/services/ai-gateway/ingress-api.md); this page is the orientation.
+The AI Gateway exposes an HTTP API that mirrors the provider SDK shapes you already use. You keep your SDK and change only the base URL and the credential. The full caller's reference is the [ingress API guide](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/developers/architecture/services/ai-gateway/ingress-api.md); this page is the orientation.
 
 ## Base URL and authentication
 
@@ -48,6 +48,6 @@ Every response carries headers reporting what happened — the routed model and 
 
 ## See also
 
-- [Ingress API guide](../developers/architecture/services/ai-gateway/ingress-api.md) — the complete caller's reference.
-- [Provider coverage](../developers/architecture/services/ai-gateway/provider-coverage.md) — which providers and models are supported.
+- [Ingress API guide](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/developers/architecture/services/ai-gateway/ingress-api.md) — the complete caller's reference.
+- [Provider coverage](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/developers/architecture/services/ai-gateway/provider-coverage.md) — which providers and models are supported.
 - [Getting Started](Getting-Started) — your first request end to end.

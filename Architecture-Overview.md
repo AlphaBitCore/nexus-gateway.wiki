@@ -32,7 +32,7 @@ Whatever the entry path, the platform shares one set of building blocks: the **c
 
 The backend services are written in Go and share a PostgreSQL database for persistent state, a cache, and a message queue for asynchronous work. The admin console is a React application served by the Control Plane. Agents run on user devices and connect back to the Hub.
 
-For the full developer-facing architecture — per-service and cross-cutting design — start at the developer [architecture overview](../developers/architecture/overview.md) and its [documentation index](../developers/architecture/README.md). The operator view of components as nodes is in the [Infrastructure feature docs](../users/features/cp-ui/infrastructure-nodes.md).
+For the full developer-facing architecture — per-service and cross-cutting design — start at the developer [architecture overview](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/developers/architecture/overview.md) and its [documentation index](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/developers/architecture/README.md). The operator view of components as nodes is in the [Infrastructure feature docs](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/users/features/cp-ui/infrastructure-nodes.md).
 
 ## See also
 

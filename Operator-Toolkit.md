@@ -17,7 +17,7 @@ The active environment is always visible, and a **production** environment is sh
 
 Running `nexus` with no subcommand on a terminal opens the console. On first use an entry wizard walks you through choosing an environment, signing in, picking a model, and choosing a Virtual Key. Navigation is k9s-style: a few hot-path tabs plus a `:` command palette to jump to any view.
 
-The views cover the operator's day-to-day surface — health at a glance, a live traffic radar, single-event detail with hook decisions and a latency breakdown, provider SLOs, cost and cache ROI, a chat playground, a request lab, the emergency-passthrough kill switch, firing alerts, node health, compliance KPIs, scheduled jobs, config-sync status, the model catalog, Virtual Keys, and routing rules. The full per-view reference is in the [Operator Toolkit feature guide](../users/features/operator-toolkit.md).
+The views cover the operator's day-to-day surface — health at a glance, a live traffic radar, single-event detail with hook decisions and a latency breakdown, provider SLOs, cost and cache ROI, a chat playground, a request lab, the emergency-passthrough kill switch, firing alerts, node health, compliance KPIs, scheduled jobs, config-sync status, the model catalog, Virtual Keys, and routing rules. The full per-view reference is in the [Operator Toolkit feature guide](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/users/features/operator-toolkit.md).
 
 ### Ask Nexus
 
@@ -29,7 +29,7 @@ The console can take remediation actions — engage the kill switch, enable or d
 
 ## The CLI
 
-Every capability is also a command, so scripts and other tools can shell out to `nexus`: health, the model catalog, traffic listing and inspection, cost, SLO, a chat one-shot, a pipeline simulation, a routing dry-run ("route explain"), creating a personal Virtual Key, and toggling the kill switch. Add `--output json` for a stable JSON shape on any command, and the commands return distinct exit codes so a script can branch on success, a transport error, a usage error, an authentication prompt, an access-control denial, or a not-found. The full command reference is in the [Operator Toolkit feature guide](../users/features/operator-toolkit.md).
+Every capability is also a command, so scripts and other tools can shell out to `nexus`: health, the model catalog, traffic listing and inspection, cost, SLO, a chat one-shot, a pipeline simulation, a routing dry-run ("route explain"), creating a personal Virtual Key, and toggling the kill switch. Add `--output json` for a stable JSON shape on any command, and the commands return distinct exit codes so a script can branch on success, a transport error, a usage error, an authentication prompt, an access-control denial, or a not-found. The full command reference is in the [Operator Toolkit feature guide](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/users/features/operator-toolkit.md).
 
 ## MCP server (for agents)
 
@@ -41,11 +41,11 @@ Anything that sends real traffic — the chat playground, the request lab, the s
 
 ## Installation
 
-`nexus` is a single static binary. See [Installation and Deployment](Installation-and-Deployment) for the deployment models, and the [Operator Toolkit feature guide](../users/features/operator-toolkit.md) for the complete view and command reference.
+`nexus` is a single static binary. See [Installation and Deployment](Installation-and-Deployment) for the deployment models, and the [Operator Toolkit feature guide](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/users/features/operator-toolkit.md) for the complete view and command reference.
 
 ## See also
 
 - [Using the Control Plane](Using-the-Control-Plane) — the web console with the same capabilities
 - [API and Client Integration](API-and-Client-Integration) — driving the gateway programmatically
 - [Getting Started](Getting-Started) — first run and a first request
-- [Operator Toolkit feature guide](../users/features/operator-toolkit.md) — the full per-view and per-command reference
+- [Operator Toolkit feature guide](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/users/features/operator-toolkit.md) — the full per-view and per-command reference

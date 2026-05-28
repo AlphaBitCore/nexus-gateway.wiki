@@ -27,7 +27,7 @@ The one consequence to know: if `go.work` is missing from a build context — fo
 
 ## Conventions
 
-Code style and micro-decisions live in [`conventions.md`](../developers/workflow/conventions.md). Operational debugging — service logs, the admin-API helper, body-level debug logging — is in [`local-dev-debugging.md`](../developers/workflow/local-dev-debugging.md).
+Code style and micro-decisions live in [`conventions.md`](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/developers/workflow/conventions.md). Operational debugging — service logs, the admin-API helper, body-level debug logging — is in [`local-dev-debugging.md`](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/developers/workflow/local-dev-debugging.md).
 
 ## See also
 

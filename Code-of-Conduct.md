@@ -1,6 +1,6 @@
 # Code of Conduct
 
-The Nexus Gateway community follows a Code of Conduct adapted from the Contributor Covenant. The canonical text is [`CODE_OF_CONDUCT.md`](../../CODE_OF_CONDUCT.md) in the repository root; this page is a summary.
+The Nexus Gateway community follows a Code of Conduct adapted from the Contributor Covenant. The canonical text is [`CODE_OF_CONDUCT.md`](https://github.com/AlphaBitCore/nexus-gateway/blob/main/CODE_OF_CONDUCT.md) in the repository root; this page is a summary.
 
 ## The pledge
 
@@ -16,7 +16,7 @@ The Code of Conduct applies across all community spaces — issues, pull request
 
 ## Reporting
 
-Reports of unacceptable behavior may be sent to the maintainers at **security@alphabitcore.com**. Reports are reviewed promptly and fairly, and the reporter's privacy is respected. The full text, including enforcement, is in [`CODE_OF_CONDUCT.md`](../../CODE_OF_CONDUCT.md).
+Reports of unacceptable behavior may be sent to the maintainers at **security@alphabitcore.com**. Reports are reviewed promptly and fairly, and the reporter's privacy is respected. The full text, including enforcement, is in [`CODE_OF_CONDUCT.md`](https://github.com/AlphaBitCore/nexus-gateway/blob/main/CODE_OF_CONDUCT.md).
 
 ## See also
 
