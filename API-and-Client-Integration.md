@@ -26,6 +26,7 @@ curl -sS http://localhost:3050/v1/chat/completions \
 | `POST /v1/messages` | Anthropic Messages | yes |
 | `POST /v1/responses` | OpenAI Responses | yes |
 | `POST /v1/embeddings` | OpenAI Embeddings | no |
+| `GET /v1/models`, `GET /v1/models/{model}` | model catalog | no |
 | `POST /v1/estimate` | cost preview, no upstream call | no |
 
 Provider-native shims also exist for GLM, Azure OpenAI, and Gemini paths, so an SDK already pointed at one of those works against the gateway with only a base-URL and credential change. The canonical `/v1/*` routes are the primary surface.
@@ -37,6 +38,8 @@ You do not have to match your API shape to the target provider. The gateway acce
 ## Choosing the model
 
 The request's `model` field drives routing. Send a concrete model and the gateway resolves it through the active routing rules; send the `auto` sentinel to hand model selection to the smart router. Provider-specific parameters that have no OpenAI equivalent travel in the `nexus.ext.<provider>.<key>` namespace on the request body.
+
+To discover which models you can call, `GET /v1/models` returns the catalog scoped to your virtual key — it requires the same credential, and an unauthenticated call is rejected. Each entry carries metadata you can use to pick a model locally without another round-trip: aliases, capability features, the context window, lifecycle (`ga`/`preview`/`deprecated`), input and output modalities, and configured pricing. The response follows your SDK's shape — an OpenAI-style list by default, or Anthropic's `/v1/models` shape when you send an `anthropic-version` header. `GET /v1/models/{model}` returns a single model in the same shape.
 
 ## Streaming
 

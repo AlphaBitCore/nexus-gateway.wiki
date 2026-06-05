@@ -19,7 +19,7 @@ The Control Plane is the admin console where you configure every aspect of how N
 
 ## Identity and access
 
-- [IAM](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/users/features/cp-ui/iam.md) — organizations, projects, users, roles, policies, the policy simulator, and identity providers.
+- [IAM](https://github.com/AlphaBitCore/nexus-gateway/blob/main/docs/users/features/cp-ui/iam.md) — organizations, projects, users, roles, policies, the policy simulator, OAuth clients (the inventory of third-party apps allowed to call the admin OAuth endpoints), and identity providers.
 
 ## Fleet and devices
 
